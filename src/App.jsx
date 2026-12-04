@@ -101,7 +101,7 @@ function Footer() {
       </div>
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} КОНГЛОМЕРАТ ГИБРИД</span>
-        <span>СОЗДАЁМ ТО, ЧЕГО ЕЩЁ НЕ СУЩЕСТВУЕТ</span>
+        <span>штаб квартира Новодвинск, Ломоносова 4</span>
       </div>
     </footer>
   );
